@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CPUtemperature.Widget</RootNamespace>
+    <AssemblyName>CPUtemperature.WidgetCore</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Service\src\HardwareMonitorService.Core\HardwareMonitorService.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Widget\Templates\CpuTemperatureWidget.json" LogicalName="HardwareMonitorService.Core.WidgetTemplate.json" />
+    <EmbeddedResource Include="Widget\Templates\CpuTemperatureStatus.json" LogicalName="HardwareMonitorService.Core.StatusTemplate.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Drawing.Common" Version="10.0.0" />
+  </ItemGroup>
+
+</Project>

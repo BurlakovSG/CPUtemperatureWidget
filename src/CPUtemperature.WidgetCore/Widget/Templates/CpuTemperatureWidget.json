@@ -1,0 +1,446 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Container",
+      "$when": "${$host.widgetSize==\"small\"}",
+      "spacing": "none",
+      "items": [
+        {
+          "type": "Container",
+          "spacing": "none",
+          "style": "emphasis",
+          "minHeight": "88px",
+          "backgroundImage": {
+            "url": "${smallChartImageUrl}",
+            "fillMode": "cover"
+          },
+          "items": [
+            {
+              "type": "Image",
+              "url": "${spacerImageUrl}",
+              "altText": "",
+              "width": "1px",
+              "height": "9px",
+              "spacing": "none"
+            },
+            {
+              "type": "ColumnSet",
+              "spacing": "none",
+              "columns": [
+                {
+                  "type": "Column",
+                  "width": "12px",
+                  "spacing": "none",
+                  "items": []
+                },
+                {
+                  "type": "Column",
+                  "width": "stretch",
+                  "spacing": "none",
+                  "items": [
+                    {
+                      "type": "Image",
+                      "url": "${temperatureShortImageUrl}",
+                      "altText": "${temperatureShort}",
+                      "width": "80px",
+                      "height": "34px",
+                      "spacing": "none"
+                    }
+                  ]
+                },
+                {
+                  "type": "Column",
+                  "width": "auto",
+                  "spacing": "none",
+                  "verticalContentAlignment": "top",
+                  "items": [
+                    {
+                      "type": "Image",
+                      "url": "${spacerImageUrl}",
+                      "altText": "",
+                      "width": "1px",
+                      "height": "1px",
+                      "spacing": "none"
+                    },
+                    {
+                      "type": "ColumnSet",
+                      "spacing": "none",
+                      "columns": [
+                        {
+                          "type": "Column",
+                          "width": "auto",
+                          "spacing": "none",
+                          "verticalContentAlignment": "center",
+                          "items": [
+                            {
+                              "type": "Image",
+                              "url": "${fanIconUrl}",
+                              "altText": "Вентилятор",
+                              "width": "16px",
+                              "height": "16px",
+                              "spacing": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "Column",
+                          "width": "6px",
+                          "spacing": "none",
+                          "items": []
+                        },
+                        {
+                          "type": "Column",
+                          "width": "auto",
+                          "spacing": "none",
+                          "verticalContentAlignment": "center",
+                          "items": [
+                            {
+                              "type": "TextBlock",
+                              "text": "${fanText}",
+                              "size": "small",
+                              "spacing": "none",
+                              "wrap": false
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Column",
+                  "width": "11px",
+                  "spacing": "none",
+                  "items": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "$when": "${$host.widgetSize==\"medium\"}",
+      "spacing": "none",
+      "items": [
+        {
+          "type": "ColumnSet",
+          "spacing": "none",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "verticalContentAlignment": "center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "${cpuName}",
+                  "size": "small",
+                  "weight": "bolder",
+                  "isSubtle": true,
+                  "spacing": "none",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "${updatedIconTime}",
+                  "size": "small",
+                  "isSubtle": true,
+                  "horizontalAlignment": "right",
+                  "spacing": "none",
+                  "wrap": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Container",
+          "spacing": "small",
+          "style": "emphasis",
+          "minHeight": "210px",
+          "backgroundImage": {
+            "url": "${chartImageUrl}",
+            "fillMode": "cover"
+          },
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "\u00a0",
+              "size": "small",
+              "spacing": "none"
+            },
+            {
+              "type": "ColumnSet",
+              "spacing": "none",
+              "columns": [
+                {
+                  "type": "Column",
+                  "width": "12px",
+                  "items": []
+                },
+                {
+                  "type": "Column",
+                  "width": "stretch",
+                  "items": [
+                    {
+                      "type": "Image",
+                      "url": "${temperatureValueImageUrl}",
+                      "altText": "${temperatureValue}",
+                      "width": "100px",
+                      "height": "34px",
+                      "spacing": "none"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "verticalContentAlignment": "center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "${loadLine}",
+                  "spacing": "none",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "center",
+              "items": [
+                {
+                  "type": "ColumnSet",
+                  "spacing": "none",
+                  "columns": [
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "verticalContentAlignment": "center",
+                      "items": [
+                        {
+                          "type": "Image",
+                          "url": "${fanIconUrl}",
+                          "altText": "Вентилятор",
+                          "width": "16px",
+                          "height": "16px",
+                          "spacing": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "verticalContentAlignment": "center",
+                      "items": [
+                        {
+                          "type": "TextBlock",
+                          "text": "${fanText}",
+                          "spacing": "none",
+                          "wrap": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "$when": "${$host.widgetSize==\"large\"}",
+      "spacing": "none",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "${cpuName}",
+          "size": "small",
+          "weight": "bolder",
+          "isSubtle": true,
+          "spacing": "none",
+          "wrap": false
+        },
+        {
+          "type": "Image",
+          "url": "${temperatureValueImageUrl}",
+          "altText": "${temperatureValue}",
+          "width": "100px",
+          "height": "34px",
+          "spacing": "small"
+        },
+        {
+          "type": "Image",
+          "url": "${largeChartImageUrl}",
+          "altText": "График температуры",
+          "width": "268px",
+          "height": "168px",
+          "spacing": "small"
+        },
+        {
+          "type": "Image",
+          "url": "${scaleLegendImageUrl}",
+          "altText": "Шкала температур: НОРМА до 65 °C, ТЕПЛО 65–79 °C, ГОРЯЧО 80–89 °C, КРИТИЧНО от 90 °C",
+          "width": "268px",
+          "height": "32px",
+          "spacing": "small"
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "none",
+              "items": [
+              {
+                "type": "Container",
+                "style": "emphasis",
+                "spacing": "none",
+                "minHeight": "58px",
+                "items": [
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "7px", "spacing": "none" },
+                  { "type": "ColumnSet", "spacing": "none", "columns": [
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] },
+                    { "type": "Column", "width": "stretch", "spacing": "none", "items": [
+                      { "type": "TextBlock", "text": "НАГРУЗКА", "size": "small", "weight": "bolder", "isSubtle": true, "spacing": "none", "wrap": false },
+                      { "type": "TextBlock", "text": "${loadValue}", "size": "large", "weight": "bolder", "spacing": "none", "wrap": false }
+                    ] },
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] }
+                  ] },
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "6px", "spacing": "none" }
+                ]
+              }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "6px",
+              "spacing": "none",
+              "items": []
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "none",
+              "items": [
+              {
+                "type": "Container",
+                "style": "emphasis",
+                "spacing": "none",
+                "minHeight": "58px",
+                "items": [
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "7px", "spacing": "none" },
+                  { "type": "ColumnSet", "spacing": "none", "columns": [
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] },
+                    { "type": "Column", "width": "stretch", "spacing": "none", "items": [
+                      { "type": "TextBlock", "text": "МАКСИМУМ", "size": "small", "weight": "bolder", "isSubtle": true, "spacing": "none", "wrap": false },
+                      { "type": "TextBlock", "text": "${maxValue}", "size": "large", "weight": "bolder", "spacing": "none", "wrap": false }
+                    ] },
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] }
+                  ] },
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "6px", "spacing": "none" }
+                ]
+              }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "none",
+              "items": [
+              {
+                "type": "Container",
+                "style": "emphasis",
+                "spacing": "none",
+                "minHeight": "58px",
+                "items": [
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "7px", "spacing": "none" },
+                  { "type": "ColumnSet", "spacing": "none", "columns": [
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] },
+                    { "type": "Column", "width": "stretch", "spacing": "none", "items": [
+                      { "type": "TextBlock", "text": "ВЕНТИЛЯТОР", "size": "small", "weight": "bolder", "isSubtle": true, "spacing": "none", "wrap": false },
+                      { "type": "TextBlock", "text": "${fanText}", "size": "large", "weight": "bolder", "spacing": "none", "wrap": false }
+                    ] },
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] }
+                  ] },
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "6px", "spacing": "none" }
+                ]
+              }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "6px",
+              "spacing": "none",
+              "items": []
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "none",
+              "items": [
+              {
+                "type": "Container",
+                "style": "emphasis",
+                "spacing": "none",
+                "minHeight": "58px",
+                "items": [
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "7px", "spacing": "none" },
+                  { "type": "ColumnSet", "spacing": "none", "columns": [
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] },
+                    { "type": "Column", "width": "stretch", "spacing": "none", "items": [
+                      { "type": "TextBlock", "text": "ОБНОВЛЕНО", "size": "small", "weight": "bolder", "isSubtle": true, "spacing": "none", "wrap": false },
+                      { "type": "TextBlock", "text": "${updatedTime}", "size": "large", "weight": "bolder", "spacing": "none", "wrap": false }
+                    ] },
+                    { "type": "Column", "width": "10px", "spacing": "none", "items": [] }
+                  ] },
+                  { "type": "Image", "url": "${spacerImageUrl}", "altText": "", "width": "1px", "height": "6px", "spacing": "none" }
+                ]
+              }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "TextBlock",
+          "text": "${sensorLine}",
+          "size": "small",
+          "isSubtle": true,
+          "spacing": "small",
+          "wrap": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "ТЕМПЕРАТУРА ПРОЦЕССОРА",
+      "size": "small",
+      "weight": "bolder",
+      "isSubtle": true,
+      "spacing": "none"
+    },
+    {
+      "type": "TextBlock",
+      "text": "${title}",
+      "size": "medium",
+      "weight": "bolder",
+      "spacing": "small",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "${message}",
+      "isSubtle": true,
+      "spacing": "small",
+      "wrap": true
+    }
+  ]
+}
